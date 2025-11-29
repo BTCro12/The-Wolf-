@@ -1,0 +1,35 @@
+{
+  "name": "The Wolf 🐺",
+  "symbol": "WOLF",
+  "description": "A fierce and determined wolf warrior representing strength, loyalty, and dominance in the crypto battlefield.",
+  "image": "https://raw.githubusercontent.com/BTCro12/The-Wolf-/main/file_00000000175071f48cf264f727af9d9a.png",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Wolf"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Warrior"
+    },
+    {
+      "trait_type": "Theme",
+      "value": "Alpha"
+    }
+  ],
+  "seller_fee_basis_points": 0,
+  "properties": {
+    "creators": [
+      {
+        "address": "89Vq7FCckny4Z6UVKgwnMcm14GHHz9QESvfEcUcdZcY7",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/BTCro12/The-Wolf-/main/file_00000000175071f48cf264f727af9d9a.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
